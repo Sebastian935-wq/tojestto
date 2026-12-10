@@ -1,0 +1,2081 @@
+{
+  "offers": [
+    {
+      "seller": "Demo_033",
+      "price": 9500,
+      "stack": {
+        "id": "minecraft:name_tag",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_034",
+      "price": 113400,
+      "stack": {
+        "id": "minecraft:diamond_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_035",
+      "price": 109600,
+      "stack": {
+        "id": "minecraft:diamond_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_036",
+      "price": 49000,
+      "stack": {
+        "id": "minecraft:blue_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_037",
+      "price": 95600,
+      "stack": {
+        "id": "minecraft:blaze_rod",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Eventówka DEMO\", \"color\": \"light_purple\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_038",
+      "price": 89400,
+      "stack": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_039",
+      "price": 100200,
+      "stack": {
+        "id": "minecraft:diamond_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_040",
+      "price": 87700,
+      "stack": {
+        "id": "minecraft:diamond_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_041",
+      "price": 232700,
+      "stack": {
+        "id": "minecraft:netherite_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_042",
+      "price": 29500,
+      "stack": {
+        "id": "minecraft:totem_of_undying",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_043",
+      "price": 19800,
+      "stack": {
+        "id": "minecraft:iron_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_044",
+      "price": 24100,
+      "stack": {
+        "id": "minecraft:experience_bottle",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_045",
+      "price": 38800,
+      "stack": {
+        "id": "minecraft:pig_spawn_egg",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_046",
+      "price": 8100,
+      "stack": {
+        "id": "minecraft:firework_rocket",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_047",
+      "price": 362800,
+      "stack": {
+        "id": "minecraft:elytra",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_048",
+      "price": 24100,
+      "stack": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_049",
+      "price": 24600,
+      "stack": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_050",
+      "price": 106300,
+      "stack": {
+        "id": "minecraft:diamond_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_051",
+      "price": 23600,
+      "stack": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_052",
+      "price": 246300,
+      "stack": {
+        "id": "minecraft:netherite_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_053",
+      "price": 97100,
+      "stack": {
+        "id": "minecraft:tripwire_hook",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Klucz legendarny DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_054",
+      "price": 97900,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Regeneracja DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_055",
+      "price": 15200,
+      "stack": {
+        "id": "minecraft:gold_ingot",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_056",
+      "price": 6000,
+      "stack": {
+        "id": "minecraft:obsidian",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_057",
+      "price": 84900,
+      "stack": {
+        "id": "minecraft:diamond_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_058",
+      "price": 33500,
+      "stack": {
+        "id": "minecraft:diamond",
+        "count": 32
+      }
+    },
+    {
+      "seller": "Demo_059",
+      "price": 26900,
+      "stack": {
+        "id": "minecraft:iron_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_060",
+      "price": 197000,
+      "stack": {
+        "id": "minecraft:netherite_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_061",
+      "price": 51000,
+      "stack": {
+        "id": "minecraft:wolf_spawn_egg",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_062",
+      "price": 64400,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Szybkości DEMO\", \"color\": \"aqua\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_063",
+      "price": 217400,
+      "stack": {
+        "id": "minecraft:netherite_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_064",
+      "price": 71800,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Wampiryzmu DEMO\", \"color\": \"dark_red\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_065",
+      "price": 16700,
+      "stack": {
+        "id": "minecraft:emerald",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_066",
+      "price": 42600,
+      "stack": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_067",
+      "price": 179100,
+      "stack": {
+        "id": "minecraft:netherite_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_068",
+      "price": 19000,
+      "stack": {
+        "id": "minecraft:iron_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_069",
+      "price": 205600,
+      "stack": {
+        "id": "minecraft:mace",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_070",
+      "price": 21600,
+      "stack": {
+        "id": "minecraft:iron_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_071",
+      "price": 11600,
+      "stack": {
+        "id": "minecraft:splash_potion",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_072",
+      "price": 118500,
+      "stack": {
+        "id": "minecraft:end_rod",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Klucz eventowy DEMO\", \"color\": \"aqua\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_073",
+      "price": 188800,
+      "stack": {
+        "id": "minecraft:netherite_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_074",
+      "price": 128000,
+      "stack": {
+        "id": "minecraft:trident",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_075",
+      "price": 109100,
+      "stack": {
+        "id": "minecraft:diamond_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_076",
+      "price": 4600,
+      "stack": {
+        "id": "minecraft:iron_ingot",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_077",
+      "price": 77300,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Uniku DEMO\", \"color\": \"light_purple\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_078",
+      "price": 79800,
+      "stack": {
+        "id": "minecraft:red_dye",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Serce DEMO\", \"color\": \"red\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_079",
+      "price": 40600,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_080",
+      "price": 181600,
+      "stack": {
+        "id": "minecraft:netherite_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_081",
+      "price": 17100,
+      "stack": {
+        "id": "minecraft:iron_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_082",
+      "price": 45500,
+      "stack": {
+        "id": "minecraft:crossbow",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_083",
+      "price": 211300,
+      "stack": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_084",
+      "price": 16700,
+      "stack": {
+        "id": "minecraft:iron_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_085",
+      "price": 112100,
+      "stack": {
+        "id": "minecraft:diamond_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_086",
+      "price": 88500,
+      "stack": {
+        "id": "minecraft:enchanted_golden_apple",
+        "count": 8
+      }
+    },
+    {
+      "seller": "Demo_087",
+      "price": 59600,
+      "stack": {
+        "id": "minecraft:shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_088",
+      "price": 25200,
+      "stack": {
+        "id": "minecraft:golden_apple",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_089",
+      "price": 10200,
+      "stack": {
+        "id": "minecraft:potion",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_090",
+      "price": 53000,
+      "stack": {
+        "id": "minecraft:purple_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_091",
+      "price": 31600,
+      "stack": {
+        "id": "minecraft:end_crystal",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_092",
+      "price": 9200,
+      "stack": {
+        "id": "minecraft:shield",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_093",
+      "price": 169100,
+      "stack": {
+        "id": "minecraft:netherite_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_094",
+      "price": 4700,
+      "stack": {
+        "id": "minecraft:ender_pearl",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_095",
+      "price": 202000,
+      "stack": {
+        "id": "minecraft:netherite_ingot",
+        "count": 4
+      }
+    },
+    {
+      "seller": "Demo_096",
+      "price": 68800,
+      "stack": {
+        "id": "minecraft:diamond_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_097",
+      "price": 21400,
+      "stack": {
+        "id": "minecraft:iron_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_098",
+      "price": 34900,
+      "stack": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_099",
+      "price": 50600,
+      "stack": {
+        "id": "minecraft:blue_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_100",
+      "price": 18100,
+      "stack": {
+        "id": "minecraft:iron_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_101",
+      "price": 20700,
+      "stack": {
+        "id": "minecraft:iron_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_102",
+      "price": 11800,
+      "stack": {
+        "id": "minecraft:splash_potion",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_103",
+      "price": 23100,
+      "stack": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_104",
+      "price": 114100,
+      "stack": {
+        "id": "minecraft:diamond_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_105",
+      "price": 57700,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_106",
+      "price": 41000,
+      "stack": {
+        "id": "minecraft:pig_spawn_egg",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_107",
+      "price": 107100,
+      "stack": {
+        "id": "minecraft:diamond_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_108",
+      "price": 126300,
+      "stack": {
+        "id": "minecraft:trident",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_109",
+      "price": 60500,
+      "stack": {
+        "id": "minecraft:shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_110",
+      "price": 14100,
+      "stack": {
+        "id": "minecraft:emerald",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_111",
+      "price": 230300,
+      "stack": {
+        "id": "minecraft:netherite_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_112",
+      "price": 92700,
+      "stack": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_113",
+      "price": 21200,
+      "stack": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_114",
+      "price": 267600,
+      "stack": {
+        "id": "minecraft:netherite_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_115",
+      "price": 6300,
+      "stack": {
+        "id": "minecraft:ender_pearl",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_116",
+      "price": 149600,
+      "stack": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_117",
+      "price": 168500,
+      "stack": {
+        "id": "minecraft:netherite_ingot",
+        "count": 4
+      }
+    },
+    {
+      "seller": "Demo_118",
+      "price": 8200,
+      "stack": {
+        "id": "minecraft:name_tag",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_119",
+      "price": 230200,
+      "stack": {
+        "id": "minecraft:netherite_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_120",
+      "price": 202400,
+      "stack": {
+        "id": "minecraft:netherite_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_121",
+      "price": 47600,
+      "stack": {
+        "id": "minecraft:diamond",
+        "count": 32
+      }
+    },
+    {
+      "seller": "Demo_122",
+      "price": 96500,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Regeneracja DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_123",
+      "price": 95600,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Uniku DEMO\", \"color\": \"light_purple\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_124",
+      "price": 75500,
+      "stack": {
+        "id": "minecraft:enchanted_golden_apple",
+        "count": 8
+      }
+    },
+    {
+      "seller": "Demo_125",
+      "price": 115000,
+      "stack": {
+        "id": "minecraft:diamond_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_126",
+      "price": 26900,
+      "stack": {
+        "id": "minecraft:iron_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_127",
+      "price": 6700,
+      "stack": {
+        "id": "minecraft:shield",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_128",
+      "price": 15900,
+      "stack": {
+        "id": "minecraft:experience_bottle",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_129",
+      "price": 18700,
+      "stack": {
+        "id": "minecraft:totem_of_undying",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_130",
+      "price": 223500,
+      "stack": {
+        "id": "minecraft:netherite_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_131",
+      "price": 86600,
+      "stack": {
+        "id": "minecraft:diamond_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_132",
+      "price": 117900,
+      "stack": {
+        "id": "minecraft:diamond_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_133",
+      "price": 360900,
+      "stack": {
+        "id": "minecraft:elytra",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_134",
+      "price": 7200,
+      "stack": {
+        "id": "minecraft:obsidian",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_135",
+      "price": 79000,
+      "stack": {
+        "id": "minecraft:end_rod",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Klucz eventowy DEMO\", \"color\": \"aqua\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_136",
+      "price": 171400,
+      "stack": {
+        "id": "minecraft:mace",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_137",
+      "price": 15800,
+      "stack": {
+        "id": "minecraft:iron_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_138",
+      "price": 64200,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Szybkości DEMO\", \"color\": \"aqua\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_139",
+      "price": 53400,
+      "stack": {
+        "id": "minecraft:purple_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_140",
+      "price": 232400,
+      "stack": {
+        "id": "minecraft:netherite_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_141",
+      "price": 92700,
+      "stack": {
+        "id": "minecraft:diamond_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_142",
+      "price": 25900,
+      "stack": {
+        "id": "minecraft:end_crystal",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_143",
+      "price": 93300,
+      "stack": {
+        "id": "minecraft:tripwire_hook",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Klucz legendarny DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_144",
+      "price": 7500,
+      "stack": {
+        "id": "minecraft:firework_rocket",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_145",
+      "price": 11900,
+      "stack": {
+        "id": "minecraft:gold_ingot",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_146",
+      "price": 189700,
+      "stack": {
+        "id": "minecraft:netherite_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_147",
+      "price": 11400,
+      "stack": {
+        "id": "minecraft:potion",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_148",
+      "price": 62300,
+      "stack": {
+        "id": "minecraft:red_dye",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Serce DEMO\", \"color\": \"red\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_149",
+      "price": 5700,
+      "stack": {
+        "id": "minecraft:iron_ingot",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_150",
+      "price": 219000,
+      "stack": {
+        "id": "minecraft:netherite_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_151",
+      "price": 43200,
+      "stack": {
+        "id": "minecraft:wolf_spawn_egg",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_152",
+      "price": 47400,
+      "stack": {
+        "id": "minecraft:crossbow",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_153",
+      "price": 26300,
+      "stack": {
+        "id": "minecraft:iron_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_154",
+      "price": 95800,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Wampiryzmu DEMO\", \"color\": \"dark_red\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_155",
+      "price": 154400,
+      "stack": {
+        "id": "minecraft:blaze_rod",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Eventówka DEMO\", \"color\": \"light_purple\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_156",
+      "price": 16000,
+      "stack": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_157",
+      "price": 31200,
+      "stack": {
+        "id": "minecraft:golden_apple",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_158",
+      "price": 112000,
+      "stack": {
+        "id": "minecraft:diamond_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_159",
+      "price": 24400,
+      "stack": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_160",
+      "price": 75400,
+      "stack": {
+        "id": "minecraft:purple_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_161",
+      "price": 26700,
+      "stack": {
+        "id": "minecraft:iron_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_162",
+      "price": 21900,
+      "stack": {
+        "id": "minecraft:experience_bottle",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_163",
+      "price": 25700,
+      "stack": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_164",
+      "price": 99400,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Uniku DEMO\", \"color\": \"light_purple\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_165",
+      "price": 13100,
+      "stack": {
+        "id": "minecraft:gold_ingot",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_166",
+      "price": 54100,
+      "stack": {
+        "id": "minecraft:blue_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_167",
+      "price": 71200,
+      "stack": {
+        "id": "minecraft:diamond_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_168",
+      "price": 11400,
+      "stack": {
+        "id": "minecraft:potion",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_169",
+      "price": 80100,
+      "stack": {
+        "id": "minecraft:tripwire_hook",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Klucz legendarny DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_170",
+      "price": 97700,
+      "stack": {
+        "id": "minecraft:diamond_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_171",
+      "price": 37300,
+      "stack": {
+        "id": "minecraft:pig_spawn_egg",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_172",
+      "price": 7800,
+      "stack": {
+        "id": "minecraft:ender_pearl",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_173",
+      "price": 23200,
+      "stack": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_174",
+      "price": 23200,
+      "stack": {
+        "id": "minecraft:iron_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_175",
+      "price": 77800,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Wampiryzmu DEMO\", \"color\": \"dark_red\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_176",
+      "price": 77400,
+      "stack": {
+        "id": "minecraft:shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_177",
+      "price": 90000,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Regeneracja DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_178",
+      "price": 69200,
+      "stack": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_179",
+      "price": 116600,
+      "stack": {
+        "id": "minecraft:enchanted_golden_apple",
+        "count": 8
+      }
+    },
+    {
+      "seller": "Demo_180",
+      "price": 201600,
+      "stack": {
+        "id": "minecraft:netherite_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_181",
+      "price": 123900,
+      "stack": {
+        "id": "minecraft:end_rod",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Klucz eventowy DEMO\", \"color\": \"aqua\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_182",
+      "price": 112000,
+      "stack": {
+        "id": "minecraft:diamond_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_183",
+      "price": 23000,
+      "stack": {
+        "id": "minecraft:golden_apple",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_184",
+      "price": 228100,
+      "stack": {
+        "id": "minecraft:netherite_ingot",
+        "count": 4
+      }
+    },
+    {
+      "seller": "Demo_185",
+      "price": 10700,
+      "stack": {
+        "id": "minecraft:shield",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_186",
+      "price": 6900,
+      "stack": {
+        "id": "minecraft:iron_ingot",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_187",
+      "price": 79000,
+      "stack": {
+        "id": "minecraft:diamond_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_188",
+      "price": 9100,
+      "stack": {
+        "id": "minecraft:name_tag",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_189",
+      "price": 159300,
+      "stack": {
+        "id": "minecraft:netherite_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_190",
+      "price": 222000,
+      "stack": {
+        "id": "minecraft:netherite_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_191",
+      "price": 42200,
+      "stack": {
+        "id": "minecraft:diamond",
+        "count": 32
+      }
+    },
+    {
+      "seller": "Demo_192",
+      "price": 19800,
+      "stack": {
+        "id": "minecraft:iron_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_193",
+      "price": 132300,
+      "stack": {
+        "id": "minecraft:trident",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_194",
+      "price": 339500,
+      "stack": {
+        "id": "minecraft:elytra",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_195",
+      "price": 20700,
+      "stack": {
+        "id": "minecraft:iron_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_196",
+      "price": 69900,
+      "stack": {
+        "id": "minecraft:red_dye",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Serce DEMO\", \"color\": \"red\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_197",
+      "price": 212600,
+      "stack": {
+        "id": "minecraft:netherite_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_198",
+      "price": 73900,
+      "stack": {
+        "id": "minecraft:diamond_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_199",
+      "price": 12300,
+      "stack": {
+        "id": "minecraft:firework_rocket",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_200",
+      "price": 13800,
+      "stack": {
+        "id": "minecraft:emerald",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_201",
+      "price": 169600,
+      "stack": {
+        "id": "minecraft:netherite_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_202",
+      "price": 113800,
+      "stack": {
+        "id": "minecraft:diamond_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_203",
+      "price": 25600,
+      "stack": {
+        "id": "minecraft:iron_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_204",
+      "price": 212500,
+      "stack": {
+        "id": "minecraft:mace",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_205",
+      "price": 264400,
+      "stack": {
+        "id": "minecraft:netherite_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_206",
+      "price": 256700,
+      "stack": {
+        "id": "minecraft:netherite_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_207",
+      "price": 48500,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_208",
+      "price": 28300,
+      "stack": {
+        "id": "minecraft:totem_of_undying",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_209",
+      "price": 6100,
+      "stack": {
+        "id": "minecraft:obsidian",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_210",
+      "price": 13700,
+      "stack": {
+        "id": "minecraft:splash_potion",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_211",
+      "price": 112700,
+      "stack": {
+        "id": "minecraft:blaze_rod",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Eventówka DEMO\", \"color\": \"light_purple\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_212",
+      "price": 148000,
+      "stack": {
+        "id": "minecraft:netherite_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_213",
+      "price": 36000,
+      "stack": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_214",
+      "price": 45800,
+      "stack": {
+        "id": "minecraft:wolf_spawn_egg",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_215",
+      "price": 84800,
+      "stack": {
+        "id": "minecraft:diamond_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_216",
+      "price": 26900,
+      "stack": {
+        "id": "minecraft:end_crystal",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_217",
+      "price": 229600,
+      "stack": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_218",
+      "price": 50700,
+      "stack": {
+        "id": "minecraft:crossbow",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_219",
+      "price": 57900,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Szybkości DEMO\", \"color\": \"aqua\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_220",
+      "price": 112400,
+      "stack": {
+        "id": "minecraft:diamond_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_221",
+      "price": 23800,
+      "stack": {
+        "id": "minecraft:iron_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_222",
+      "price": 72200,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Wampiryzmu DEMO\", \"color\": \"dark_red\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_223",
+      "price": 32000,
+      "stack": {
+        "id": "minecraft:crossbow",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_224",
+      "price": 23500,
+      "stack": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_225",
+      "price": 7300,
+      "stack": {
+        "id": "minecraft:potion",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_226",
+      "price": 184400,
+      "stack": {
+        "id": "minecraft:netherite_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_227",
+      "price": 440300,
+      "stack": {
+        "id": "minecraft:elytra",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_228",
+      "price": 65200,
+      "stack": {
+        "id": "minecraft:diamond_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_229",
+      "price": 19700,
+      "stack": {
+        "id": "minecraft:iron_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_230",
+      "price": 6000,
+      "stack": {
+        "id": "minecraft:iron_ingot",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_231",
+      "price": 23700,
+      "stack": {
+        "id": "minecraft:iron_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_232",
+      "price": 128000,
+      "stack": {
+        "id": "minecraft:mace",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_233",
+      "price": 45000,
+      "stack": {
+        "id": "minecraft:purple_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_234",
+      "price": 17800,
+      "stack": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_235",
+      "price": 27500,
+      "stack": {
+        "id": "minecraft:totem_of_undying",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_236",
+      "price": 7500,
+      "stack": {
+        "id": "minecraft:ender_pearl",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_237",
+      "price": 7100,
+      "stack": {
+        "id": "minecraft:obsidian",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_238",
+      "price": 53000,
+      "stack": {
+        "id": "minecraft:diamond",
+        "count": 32
+      }
+    },
+    {
+      "seller": "Demo_239",
+      "price": 9600,
+      "stack": {
+        "id": "minecraft:firework_rocket",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_240",
+      "price": 65200,
+      "stack": {
+        "id": "minecraft:diamond_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_241",
+      "price": 10300,
+      "stack": {
+        "id": "minecraft:gold_ingot",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_242",
+      "price": 70200,
+      "stack": {
+        "id": "minecraft:red_dye",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Serce DEMO\", \"color\": \"red\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_243",
+      "price": 150700,
+      "stack": {
+        "id": "minecraft:netherite_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_244",
+      "price": 37600,
+      "stack": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_245",
+      "price": 24800,
+      "stack": {
+        "id": "minecraft:experience_bottle",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_246",
+      "price": 69500,
+      "stack": {
+        "id": "minecraft:shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_247",
+      "price": 68500,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Regeneracja DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_248",
+      "price": 68900,
+      "stack": {
+        "id": "minecraft:enchanted_golden_apple",
+        "count": 8
+      }
+    },
+    {
+      "seller": "Demo_249",
+      "price": 31300,
+      "stack": {
+        "id": "minecraft:golden_apple",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_250",
+      "price": 110500,
+      "stack": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_251",
+      "price": 73600,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Uniku DEMO\", \"color\": \"light_purple\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_252",
+      "price": 212500,
+      "stack": {
+        "id": "minecraft:netherite_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_253",
+      "price": 44900,
+      "stack": {
+        "id": "minecraft:wolf_spawn_egg",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_254",
+      "price": 143400,
+      "stack": {
+        "id": "minecraft:blaze_rod",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Eventówka DEMO\", \"color\": \"light_purple\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_255",
+      "price": 24600,
+      "stack": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_256",
+      "price": 12500,
+      "stack": {
+        "id": "minecraft:emerald",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_257",
+      "price": 80700,
+      "stack": {
+        "id": "minecraft:diamond_leggings",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_258",
+      "price": 75400,
+      "stack": {
+        "id": "minecraft:trident",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_259",
+      "price": 24800,
+      "stack": {
+        "id": "minecraft:iron_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_260",
+      "price": 15500,
+      "stack": {
+        "id": "minecraft:splash_potion",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_261",
+      "price": 114900,
+      "stack": {
+        "id": "minecraft:diamond_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_262",
+      "price": 50000,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_263",
+      "price": 108400,
+      "stack": {
+        "id": "minecraft:diamond_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_264",
+      "price": 9300,
+      "stack": {
+        "id": "minecraft:shield",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_265",
+      "price": 77800,
+      "stack": {
+        "id": "minecraft:end_rod",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Klucz eventowy DEMO\", \"color\": \"aqua\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_266",
+      "price": 145400,
+      "stack": {
+        "id": "minecraft:netherite_ingot",
+        "count": 4
+      }
+    },
+    {
+      "seller": "Demo_267",
+      "price": 10700,
+      "stack": {
+        "id": "minecraft:name_tag",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_268",
+      "price": 250300,
+      "stack": {
+        "id": "minecraft:netherite_boots",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_269",
+      "price": 33300,
+      "stack": {
+        "id": "minecraft:pig_spawn_egg",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_270",
+      "price": 184300,
+      "stack": {
+        "id": "minecraft:netherite_axe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_271",
+      "price": 153000,
+      "stack": {
+        "id": "minecraft:netherite_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_272",
+      "price": 19600,
+      "stack": {
+        "id": "minecraft:iron_helmet",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_273",
+      "price": 16300,
+      "stack": {
+        "id": "minecraft:iron_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_274",
+      "price": 198300,
+      "stack": {
+        "id": "minecraft:netherite_hoe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_275",
+      "price": 22800,
+      "stack": {
+        "id": "minecraft:end_crystal",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_276",
+      "price": 183300,
+      "stack": {
+        "id": "minecraft:netherite_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_277",
+      "price": 65800,
+      "stack": {
+        "id": "minecraft:blue_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_278",
+      "price": 114800,
+      "stack": {
+        "id": "minecraft:diamond_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_279",
+      "price": 74100,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Szybkości DEMO\", \"color\": \"aqua\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_280",
+      "price": 197700,
+      "stack": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    }
+  ]
+}
